@@ -14,7 +14,7 @@ Off by default. You can choose which reasons notify, add a sound, set quiet hour
 The prompt "Open in Claude" starts with. Placeholders: `{url}`, `{repo}`, `{number}`, `{title}`.
 
 ## Sync & commands
-Click **Save** after changing these.
+Click **Save** after changing these. If you leave with unsaved changes, Octoloco asks whether to save or discard them.
 
 ![Sync and command settings](images/settings-sync.png)
 

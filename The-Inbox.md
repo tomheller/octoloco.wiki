@@ -27,6 +27,12 @@ Nothing for you to do yet: awaiting reviewers, awaiting the author, CI pending, 
 
 **Pinned** holds what you pinned. **Done** holds what you finished; a PR comes back by itself when someone else acts on it.
 
+## Snoozed
+
+**Snoozed** in the sidebar lists what you put off, until it comes back.
+
+![The snoozed list](images/snoozed.png)
+
 ## Inbox zero
 
 ![Inbox zero](images/inbox-zero.png)

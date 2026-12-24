@@ -13,11 +13,32 @@ Press `?` in the app for this list.
 | `p` | Pin |
 | `o` | Open in browser |
 | `w` | Open in worktree |
+| `r` | Review the changes |
+| `x` | Select |
 | `Ctrl/Cmd Z` | Undo |
 | `g` `i` | Go to inbox |
 | `g` `w` | Go to Waiting |
-| `[` / `]` | Previous / next list |
+| `[` / `]` | Previous / next tab |
 | `g` `1`–`9` | Switch workspace |
 | `?` | Help |
 
 ![The shortcuts overlay](images/shortcuts.png)
+
+## In the review view
+
+| Key | Action |
+|---|---|
+| `j` / `k` | Next / previous file |
+| `n` / `p` | Next / previous change |
+| `v` | Mark the file viewed |
+| `c` | Comment on the change, or mark an area of an image |
+| `f` | Comment on the whole file |
+| `r` | Finish review |
+| `s` | All changes / since my review |
+| `u` | Unified / side by side |
+| `h` | Hide whitespace changes |
+| `x` | Show or fold unchanged lines |
+| `1`–`4` | Image view: side by side, onion, swipe, pixel diff |
+| `Esc` | Close |
+
+While writing a comment: `Ctrl/Cmd Enter` saves it, `Ctrl/Cmd G` suggests a change.

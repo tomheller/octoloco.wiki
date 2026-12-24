@@ -8,6 +8,10 @@
 
 **Clone fails.** SSH is used first. Set up your SSH key for GitHub, or retry over HTTPS.
 
-**Snoozed entry in the sidebar does nothing.** There is no snoozed list yet. A snoozed PR returns when its time comes.
+**The review view says the repo is not cloned.** Diffs are read from a clone on your machine. Click **Clone it**, or clone it under [Repos](Repos-and-Worktrees).
+
+**A review cannot be sent.** The message under the comments says why, and your comments stay on your machine. Common reasons: new commits arrived, a comment lost its place, or you have an unsubmitted review on GitHub, which you need to submit or discard there first.
+
+**It says to look at the pull request first.** The connection broke while sending, so the review may have arrived. Check on GitHub before sending again.
 
 **Sync is slow or paused.** When little of your GitHub rate limit is left, syncing slows down, then pauses.

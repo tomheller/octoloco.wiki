@@ -4,6 +4,7 @@
 - [The inbox](The-Inbox)
 - [Working through your PRs](Triage)
 - [Pull request details](Pull-Request-Details)
+- [Reviewing changes](Reviewing-Changes)
 - [Search and filters](Search-and-Filters)
 - [Review sessions](Review-Sessions)
 - [Repos and worktrees](Repos-and-Worktrees)
