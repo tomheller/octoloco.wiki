@@ -28,8 +28,14 @@ Press `?` in the app for this list.
 
 | Key | Action |
 |---|---|
-| `j` / `k` | Next / previous file |
+| `j` / `k` | Next / previous file, or feedback |
+| `a` | Description and conversation |
+| `t` | Files / feedback, on your own PR |
+| `o` | Folders / reading order |
 | `n` / `p` | Next / previous change |
+| `e` | Next failing check |
+| `g` | Find in repo |
+| `[` / `]` | PR below / above in the stack |
 | `v` | Mark the file viewed |
 | `c` | Comment on the change, or mark an area of an image |
 | `f` | Comment on the whole file |
@@ -41,4 +47,4 @@ Press `?` in the app for this list.
 | `1`–`4` | Image view: side by side, onion, swipe, pixel diff |
 | `Esc` | Close |
 
-While writing a comment: `Ctrl/Cmd Enter` saves it, `Ctrl/Cmd G` suggests a change.
+While writing a comment: `Ctrl/Cmd Enter` saves it, `Ctrl/Cmd G` suggests a change, `Ctrl/Cmd .` opens saved replies.

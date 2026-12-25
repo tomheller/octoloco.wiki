@@ -15,6 +15,18 @@ Lists every repo of your enabled orgs, cloned or not.
 - Type to filter, show all, cloned, not cloned or contributed to, and sort by name, last push or open PRs. Orgs fold.
 - If an org's repos could not be read (often single sign-on), the reason is shown with **Try again**.
 
+## Branch map
+
+**Branch map** on a repo shows your open PRs and the branches in your clone along the default branch.
+
+![The branch map of a repo](images/branch-map.png)
+
+- What builds on what, and how far each is ahead and behind.
+- What needs you, has a conflict or fails, and where it is checked out.
+- Show all, only what needs you, yours, or what is on this machine.
+
+`j` / `k` move, `Enter` opens the PR, `r` its review. It fetches in the background and never changes a branch. Branches already in the default branch are counted, not listed. Without a clone you see only the PRs.
+
 ## Open a PR in a worktree
 
 Press `w` on a PR. Octoloco fetches it and creates a separate folder next to your clone, in `<repo>.worktrees/pr-<number>`. Your main working tree is never touched.

@@ -10,6 +10,8 @@
 
 **The review view says the repo is not cloned.** Diffs are read from a clone on your machine. Click **Clone it**, or clone it under [Repos](Repos-and-Worktrees).
 
+**An answer or comment cannot be sent.** The message says why, and your words are kept. If you have an unsubmitted review on GitHub, submit or discard it there before answering a thread. GitHub also refuses comments in a locked conversation.
+
 **A review cannot be sent.** The message under the comments says why, and your comments stay on your machine. Common reasons: new commits arrived, a comment lost its place, or you have an unsubmitted review on GitHub, which you need to submit or discard there first.
 
 **It says to look at the pull request first.** The connection broke while sending, so the review may have arrived. Check on GitHub before sending again.

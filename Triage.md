@@ -14,6 +14,6 @@ A typical round: move with `j` / `k`, open with `Enter`, then decide.
 
 ![The snooze menu with its presets](images/snooze.png)
 
-All of this is stored on your machine only. GitHub is not changed.
+Done, snooze and pin are stored on your machine only. GitHub is not changed.
 
 Desktop notifications for new "Needs me" items are off until you turn them on in [Settings](Settings). The tray icon shows the count.
