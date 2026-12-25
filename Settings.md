@@ -13,6 +13,9 @@ Off by default. You can choose which reasons notify, add a sound, set quiet hour
 ## Claude Code review
 The prompt "Open in Claude" starts with. Placeholders: `{url}`, `{repo}`, `{number}`, `{title}`.
 
+## AI assistants
+Lets an assistant you connect read your PRs and prepare comments. Off by default. See [AI assistants](AI-Assistants).
+
 ## Sync & commands
 Click **Save** after changing these. If you leave with unsaved changes, Octoloco asks whether to save or discard them.
 

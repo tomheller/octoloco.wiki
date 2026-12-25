@@ -5,6 +5,7 @@
 - [Working through your PRs](Triage)
 - [Pull request details](Pull-Request-Details)
 - [Reviewing changes](Reviewing-Changes)
+- [AI assistants](AI-Assistants)
 - [Feedback on your own PRs](Your-Own-Pull-Requests)
 - [Search and filters](Search-and-Filters)
 - [Review sessions](Review-Sessions)

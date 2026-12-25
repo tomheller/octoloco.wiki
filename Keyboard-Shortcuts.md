@@ -34,6 +34,7 @@ Press `?` in the app for this list.
 | `o` | Folders / reading order |
 | `n` / `p` | Next / previous change |
 | `e` | Next failing check |
+| `i` | Next comment from an assistant to check |
 | `g` | Find in repo |
 | `[` / `]` | PR below / above in the stack |
 | `v` | Mark the file viewed |

@@ -14,4 +14,6 @@ They are sent as the account the PR belongs to. If the connection breaks while s
 
 Everything else stays on your machine: done, snoozed and pinned PRs, private notes, checklists, viewed files, saved replies, ticked feedback and what you have read.
 
+An [AI assistant](AI-Assistants) you connect cannot send anything to GitHub through Octoloco. What it reads goes to whoever runs it.
+
 Octoloco never merges, pushes or commits.

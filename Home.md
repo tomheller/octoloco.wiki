@@ -9,6 +9,7 @@ Octoloco is a GitHub pull request inbox for people who review a lot of code. It 
 - [Working through your PRs](Triage): done, snooze, pin, undo, the daily loop
 - [Looking at a pull request](Pull-Request-Details): the detail pane
 - [Reviewing changes](Reviewing-Changes): diffs, comments, suggestions, approve or request changes
+- [AI assistants](AI-Assistants): let one you already use prepare comments for you to check
 - [Feedback on your own PRs](Your-Own-Pull-Requests): work through it, ask for another review
 - [Search and filters](Search-and-Filters)
 - [Review sessions](Review-Sessions): a time-boxed queue

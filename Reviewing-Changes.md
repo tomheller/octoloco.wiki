@@ -50,6 +50,10 @@ If the PR changes, your comments move along with their lines. If the lines are g
 
 **Saved replies** (`Ctrl/Cmd .`) keeps comments you write often and puts them in where you are typing.
 
+### Comments from an assistant
+
+If you [connected an AI assistant](AI-Assistants), its comments are marked as not checked. They are only sent if you add them to your review. `i` goes to the next one.
+
 ### Answering threads
 
 Threads already on GitHub show at their lines too. Click **Reply** and either **Add to review**, to send your answer with the review, or **Send now**. **Resolve** and **Reopen** take effect on GitHub at once.

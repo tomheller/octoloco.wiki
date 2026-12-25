@@ -16,4 +16,6 @@
 
 **It says to look at the pull request first.** The connection broke while sending, so the review may have arrived. Check on GitHub before sending again.
 
+**An assistant cannot use Octoloco.** Turn it on under **Settings → AI assistants**, and copy the JSON again if Octoloco was moved or reinstalled. If it says the repo has no clone, clone it under [Repos](Repos-and-Worktrees).
+
 **Sync is slow or paused.** When little of your GitHub rate limit is left, syncing slows down, then pauses.
