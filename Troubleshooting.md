@@ -1,5 +1,7 @@
 # Troubleshooting
 
+**Windows or macOS will not open the app.** See the first start under [Install](Getting-Started#install).
+
 **Nothing shows up.** Check that at least one org is on (**Choose orgs…**) and that a sync has finished (the pill at the top right). Empty pages say what is missing.
 
 **Not signed in / errors from GitHub.** Run `gh auth status`. **Settings → GitHub status** shows the account, scopes and rate limit.
